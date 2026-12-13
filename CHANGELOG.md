@@ -1,4 +1,13 @@
-# Eaglercraft 1.14.4 U1 Changelog
+# Changelog
+
+## 1.0.0 (2026-12-13)
+
+
+### Bug Fixes
+
+* correct Rust pull request label ([e9a19c5](https://github.com/mrfrenchguy23445/eaglercraft-1.14-workspace/commit/e9a19c56da3b25c6b67fef1723c975363b513fa0))
+
+## Eaglercraft 1.14.4 U1 Changelog
 **BUG FIXES**
 - Fixed water color
 - Fixed stats screen crashing the game
@@ -33,4 +42,3 @@
 - Added default username note
 - Added world hud/stats hud
 - Added datapacks gui. (Edit world screen)
-
